@@ -1,6 +1,6 @@
-# Nezihotel TGA Reporter
+#TGA Reporter for Hotels
 
-Standalone Windows desktop application for preparing monthly TGA accommodation reporting data from Akcam Asistan Onburo 2020 Excel exports.
+Standalone Windows desktop application for preparing monthly TGA accommodation reporting data from because turkish government wanted new ınfo about stay at hotel customers
 
 ## Current Status
 
@@ -14,48 +14,3 @@ Standalone Windows desktop application for preparing monthly TGA accommodation r
 - Phase 8 completed: 10k-row performance test, robust error handling (locked files, TCMB timeout/fallback, zero-division), file-based support logging without guest-level data, and a global exception handler.
 - Phase 9 completed: self-contained single-file `win-x64` publish, no .NET/Office prerequisites, Turkish user guide (`Docs/Kullanim_Kilavuzu.md`), and release checklist (`Docs/Release_Checklist.md`).
 - Phase 10 completed: hand-calculated end-to-end acceptance test, Jan 2025-Apr 2026 backfill sweep, workflow fixes, and v1.0 freeze. Release notes in `RELEASE_NOTES.md`.
-
-**Version 1.0.0** - 55 automated tests passing.
-
-## Solution Layout
-
-```text
-src/Nezihotel.App      WPF desktop app, views, viewmodels, UI composition
-src/Nezihotel.Core     Domain models and service contracts
-tests/Nezihotel.Tests  Automated tests for core behavior
-Docs/                  Project requirements and planning documents
-```
-
-## Prerequisites
-
-.NET 8 SDK is required. This machine also has a local SDK installed at:
-
-```text
-C:\Users\Poyraz\.dotnet\dotnet.exe
-```
-
-If `dotnet --version` shows .NET 7, use the full local SDK path above or install the .NET 8 SDK globally.
-
-## Build
-
-```powershell
-& "$env:USERPROFILE\.dotnet\dotnet.exe" build NezihotelApp.sln
-```
-
-## Test
-
-```powershell
-& "$env:USERPROFILE\.dotnet\dotnet.exe" test NezihotelApp.sln
-```
-
-## Run
-
-```powershell
-& "$env:USERPROFILE\.dotnet\dotnet.exe" run --project src/Nezihotel.App
-```
-
-## Publish Single-File Windows App
-
-```powershell
-& "$env:USERPROFILE\.dotnet\dotnet.exe" publish src/Nezihotel.App -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
-```
