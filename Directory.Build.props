@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <Authors>Nezihotel</Authors>
+    <Company>Nezihotel</Company>
+    <Product>Nezihotel TGA Reporter</Product>
+    <Copyright>Copyright (c) Nezihotel</Copyright>
+    <!-- Embed symbols everywhere so a single-file publish ships just one .exe. -->
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+</Project>
